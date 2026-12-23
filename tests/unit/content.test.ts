@@ -34,6 +34,8 @@ test('roles are newest first', () => {
 });
 test('certs match the spec', () => {
   expect(CERTS.map((c) => [c.name, c.issued])).toEqual([
+    ['AWS Certified AI Business Strategist', '2026-12'],
+    ['AWS Certified Generative AI Developer – Professional', '2026-12'],
     ['AWS Certified Solutions Architect – Professional', '2025-11'],
     ['AWS Certified Solutions Architect – Associate', '2024-12'],
     ['Huawei HCIA-Datacom', '2025-06'],

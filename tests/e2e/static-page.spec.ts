@@ -33,7 +33,7 @@ test('featured projects link to their live site and verified certs link to Credl
   const live = page.locator('#olympus-vision a', { hasText: 'Live site' });
   await expect(live).toHaveAttribute('href', 'https://www.olympusvisions.com/');
   await expect(page.locator('#careomni a', { hasText: 'Live site' })).toHaveCount(0);
-  await expect(page.locator('#certifications a[href^="https://www.credly.com/badges/"]')).toHaveCount(2);
+  await expect(page.locator('#certifications a[href^="https://www.credly.com/badges/"]')).toHaveCount(4);
 });
 test('Olympus demo video loads only on demand, with controls and sound left to the visitor', async ({ page }) => {
   await page.goto('/?skip=1');
@@ -65,9 +65,10 @@ test('Olympus demo video has English captions', async ({ page }) => {
 test('AWS certifications show their official badge images, in the hero and the certifications list', async ({ page }) => {
   await page.goto('/?skip=1');
   const listBadges = page.locator('#certifications img.cert-badge-image');
-  await expect(listBadges).toHaveCount(2);
+  await expect(listBadges).toHaveCount(4);
   const heroBadge = page.locator('#hero img.hero-badge-image');
   await expect(heroBadge).toHaveCount(1);
+  await expect(page.locator('#hero .badge-name')).toHaveText('AWS Certified Solutions Architect – Professional');
   for (const img of [...(await listBadges.all()), heroBadge]) {
     await img.scrollIntoViewIfNeeded();
     await expect.poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
