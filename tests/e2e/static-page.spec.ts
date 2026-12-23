@@ -76,6 +76,16 @@ test('AWS certifications show their official badge images, in the hero and the c
     await expect(img).toHaveAttribute('alt', '');
   }
 });
+for (const width of [320, 768, 1024, 1280, 1440]) {
+  test(`certification text stays inside its card at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/?skip=1');
+    const overflowingCards = await page.locator('#certifications .cert-badge').evaluateAll((cards) =>
+      cards.filter((card) => card.scrollWidth > card.clientWidth).map((card) => card.textContent),
+    );
+    expect(overflowingCards).toEqual([]);
+  });
+}
 test('every mascot on the page uses a real Bitmoji pose, not the placeholder', async ({ page }) => {
   await page.goto('/');
   const mascots = page.locator('[data-mascot] img');

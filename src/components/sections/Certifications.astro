@@ -54,7 +54,8 @@ const BADGE_IMAGE_SIZE_PX = 88;
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    /* 320px is the narrowest card that fits a badge beside the longest word in a name. */
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
     gap: var(--space-6);
   }
   .cert-slot {
