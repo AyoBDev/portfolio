@@ -33,7 +33,7 @@ test('featured projects link to their live site and verified certs link to Credl
   const live = page.locator('#olympus-vision a', { hasText: 'Live site' });
   await expect(live).toHaveAttribute('href', 'https://www.olympusvisions.com/');
   await expect(page.locator('#careomni a', { hasText: 'Live site' })).toHaveCount(0);
-  await expect(page.locator('#certifications a[href^="https://www.credly.com/badges/"]')).toHaveCount(2);
+  await expect(page.locator('#certifications a[href^="https://www.credly.com/badges/"]')).toHaveCount(4);
 });
 test('Olympus demo video loads only on demand, with controls and sound left to the visitor', async ({ page }) => {
   await page.goto('/?skip=1');
@@ -65,9 +65,10 @@ test('Olympus demo video has English captions', async ({ page }) => {
 test('AWS certifications show their official badge images, in the hero and the certifications list', async ({ page }) => {
   await page.goto('/?skip=1');
   const listBadges = page.locator('#certifications img.cert-badge-image');
-  await expect(listBadges).toHaveCount(2);
+  await expect(listBadges).toHaveCount(4);
   const heroBadge = page.locator('#hero img.hero-badge-image');
   await expect(heroBadge).toHaveCount(1);
+  await expect(page.locator('#hero .badge-name')).toHaveText('AWS Certified Solutions Architect – Professional');
   for (const img of [...(await listBadges.all()), heroBadge]) {
     await img.scrollIntoViewIfNeeded();
     await expect.poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
@@ -75,6 +76,16 @@ test('AWS certifications show their official badge images, in the hero and the c
     await expect(img).toHaveAttribute('alt', '');
   }
 });
+for (const width of [320, 768, 1024, 1280, 1440]) {
+  test(`certification text stays inside its card at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/?skip=1');
+    const overflowingCards = await page.locator('#certifications .cert-badge').evaluateAll((cards) =>
+      cards.filter((card) => card.scrollWidth > card.clientWidth).map((card) => card.textContent),
+    );
+    expect(overflowingCards).toEqual([]);
+  });
+}
 test('every mascot on the page uses a real Bitmoji pose, not the placeholder', async ({ page }) => {
   await page.goto('/');
   const mascots = page.locator('[data-mascot] img');

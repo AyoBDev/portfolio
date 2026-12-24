@@ -99,7 +99,7 @@ export const COPY = {
       production:
         'Both of my flagship products run in production: I was the backend and cloud engineer on Olympus Vision on AWS, and I built CareOmni solo. It runs inside a live agency with 227 clients, 194 caregivers and 470 active shifts.',
       certs:
-        'I hold AWS Certified Solutions Architect – Professional and Associate, plus Huawei HCIA-Datacom.',
+        'I hold five certifications: AWS Certified Generative AI Developer – Professional, AWS Certified AI Business Strategist, AWS Certified Solutions Architect – Professional and Associate, and Huawei HCIA-Datacom.',
       incidents:
         'When an AWS account move took down my API with a DNS failure, I fixed it and then codified the DNS, certificate and HTTPS listener in Terraform so it cannot happen the same way again.',
       clients:
