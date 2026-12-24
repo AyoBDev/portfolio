@@ -17,13 +17,13 @@ export type DiagramNodeId =
 
 export const COPY = {
   seo: {
-    description: `${SITE.name} is a remote Solutions Engineer who designs AWS architectures for clients and builds them, from Terraform to production backends.`,
+    description: `${SITE.name} is a remote Solutions Engineer who works out where AI fits a business, then designs and builds it on AWS.`,
   },
 
   hero: {
-    headline: 'I turn business problems into AWS architectures, then build them.',
+    headline: 'I work out where AI pays off, then build it on AWS.',
     credentialLine:
-      'AWS Solutions Architect – Professional · Solution Engineer at an AWS Advanced Tier Partner',
+      'AWS Certified in generative AI, AI business strategy and solutions architecture · Solution Engineer at an AWS Advanced Tier Partner',
     certBadgeLabel: 'Certified',
   },
 
@@ -85,7 +85,7 @@ export const COPY = {
   pitch: {
     focus: {
       solutions:
-        'At an AWS Advanced Tier Partner I design AWS architectures for customers, estimate their running costs and write the technical proposals (20+ so far). Then I build what I propose: Terraform across 20+ production client deployments and a full camera-to-cloud platform.',
+        'At an AWS Advanced Tier Partner I turn business problems into AWS architectures, estimate the running costs and write the proposals (20+ so far). Then I build them, including 20+ production chatbots on Bedrock and Lex.',
       cloud:
         'I run AWS infrastructure as code: Terraform and CloudFormation across 20+ production client deployments, and a full camera-to-cloud platform on ECS Fargate, S3, Kinesis Video Streams and Rekognition.',
       systems:
@@ -99,7 +99,7 @@ export const COPY = {
       production:
         'Both of my flagship products run in production: I was the backend and cloud engineer on Olympus Vision on AWS, and I built CareOmni solo. It runs inside a live agency with 227 clients, 194 caregivers and 470 active shifts.',
       certs:
-        'I hold five certifications: AWS Certified Generative AI Developer – Professional, AWS Certified AI Business Strategist, AWS Certified Solutions Architect – Professional and Associate, and Huawei HCIA-Datacom.',
+        'AWS Certified AI Business Strategist covers deciding what is worth building. AWS Certified Generative AI Developer – Professional covers building it. I also hold AWS Certified Solutions Architect – Professional and Associate, plus Huawei HCIA-Datacom.',
       incidents:
         'When an AWS account move took down my API with a DNS failure, I fixed it and then codified the DNS, certificate and HTTPS listener in Terraform so it cannot happen the same way again.',
       clients:
@@ -109,7 +109,7 @@ export const COPY = {
   },
 
   mascot: {
-    intro: "Hey! Hiring a Solutions Engineer? Let me show you what I've built.",
+    intro: "Hey! Got a business problem AI might solve? Let me show you what I've built.",
     focus: 'Two quick questions and I will line up the right proof.',
     proof: 'Nearly there. What would make you pick up the phone?',
     result: 'That is your match. The rest of the page is right below.',

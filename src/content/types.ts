@@ -97,7 +97,7 @@ export type Certification = {
 };
 
 export type SkillGroup = {
-  name: 'Solutions' | 'Cloud' | 'IaC & delivery' | 'Networking' | 'Backend';
+  name: 'Solutions' | 'AI' | 'Cloud' | 'IaC & delivery' | 'Networking' | 'Backend';
   items: string[];
 };
 

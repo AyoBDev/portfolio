@@ -11,6 +11,7 @@ export const SKILLS: SkillGroup[] = [
       'Client delivery',
     ],
   },
+  { name: 'AI', items: ['Bedrock', 'Lex', 'SageMaker', 'Rekognition'] },
   {
     name: 'Cloud',
     items: [
@@ -19,14 +20,11 @@ export const SKILLS: SkillGroup[] = [
       'Lambda',
       'S3',
       'KVS',
-      'Rekognition',
       'IoT',
       'RDS',
       'Route 53',
       'CloudFront',
-      'Bedrock',
       'Amplify',
-      'SageMaker',
     ],
   },
   { name: 'IaC & delivery', items: ['Terraform', 'CloudFormation', 'Docker', 'Kubernetes', 'GitHub Actions'] },

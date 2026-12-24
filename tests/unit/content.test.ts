@@ -45,8 +45,8 @@ test('four Medium articles, newest first', () => {
   expect(ARTICLES).toHaveLength(4);
   expect(ARTICLES.map((a) => a.date)).toEqual([...ARTICLES.map((a) => a.date)].sort().reverse());
 });
-test('five skill groups, solutions first, and education', () => {
-  expect(SKILLS.map((g) => g.name)).toEqual(['Solutions', 'Cloud', 'IaC & delivery', 'Networking', 'Backend']);
+test('six skill groups, solutions then AI first, and education', () => {
+  expect(SKILLS.map((g) => g.name)).toEqual(['Solutions', 'AI', 'Cloud', 'IaC & delivery', 'Networking', 'Backend']);
   expect(EDUCATION.grade).toBe('4.39 / 5.0');
 });
 test('the Arthurite role shows the solutions work from the resume', () => {

@@ -68,7 +68,7 @@ test('AWS certifications show their official badge images, in the hero and the c
   await expect(listBadges).toHaveCount(4);
   const heroBadge = page.locator('#hero img.hero-badge-image');
   await expect(heroBadge).toHaveCount(1);
-  await expect(page.locator('#hero .badge-name')).toHaveText('AWS Certified Solutions Architect – Professional');
+  await expect(page.locator('#hero .badge-name')).toHaveText('AWS Certified Generative AI Developer – Professional');
   for (const img of [...(await listBadges.all()), heroBadge]) {
     await img.scrollIntoViewIfNeeded();
     await expect.poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
