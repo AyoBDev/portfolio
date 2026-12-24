@@ -17,13 +17,13 @@ export type DiagramNodeId =
 
 export const COPY = {
   seo: {
-    description: `${SITE.name} is a remote Solutions Engineer who designs AWS architectures for clients and builds them, from Terraform to production backends.`,
+    description: `${SITE.name} is a remote Solutions Engineer who works out where AI fits a business, then designs and builds it on AWS.`,
   },
 
   hero: {
-    headline: 'I turn business problems into AWS architectures, then build them.',
+    headline: 'I work out where AI is worth building, then ship it on AWS. 20+ production chatbots so far.',
     credentialLine:
-      'AWS Solutions Architect – Professional · Solution Engineer at an AWS Advanced Tier Partner',
+      'AWS Generative AI Developer – Professional · AWS Solutions Architect – Professional · Solution Engineer at an AWS Advanced Tier Partner',
     certBadgeLabel: 'Certified',
   },
 
@@ -32,7 +32,7 @@ export const COPY = {
     'olympus-vision': 'CAMERAS, MEET THE CLOUD!',
     careomni: 'PAPER TIMESHEETS… RETIRED!',
     projects: 'SIDE QUESTS, FULLY SHIPPED',
-    experience: 'REAL JOBS, REAL UPTIME',
+    experience: 'REAL JOBS, REAL CLIENTS',
     certifications: 'THE PAPER TRAIL… VERIFIED!',
     skills: 'THE TOOLBOX, NO PERCENTAGE BARS',
     writing: 'I ALSO WRITE THINGS!',
@@ -85,11 +85,11 @@ export const COPY = {
   pitch: {
     focus: {
       solutions:
-        'At an AWS Advanced Tier Partner I design AWS architectures for customers, estimate their running costs and write the technical proposals (20+ so far). Then I build what I propose: Terraform across 20+ production client deployments and a full camera-to-cloud platform.',
+        'At an AWS Advanced Tier Partner I turn business problems into AWS architectures, estimate the running costs and write the proposals (20+ so far). Then I build them, including 20+ production chatbots on Bedrock and Lex.',
       cloud:
         'I run AWS infrastructure as code: Terraform and CloudFormation across 20+ production client deployments, and a full camera-to-cloud platform on ECS Fargate, S3, Kinesis Video Streams and Rekognition.',
       systems:
-        'I have a BSc in Telecommunication Science, I know TCP/IP, OSPF and DNS, and I worked in the University of Ilorin network operations centre as an IT Network Engineer intern.',
+        'As a network operations intern, I configured VLANs, OSPF and firewall rules on a campus network for about 50,000 people.',
       platform:
         'I build the delivery side too: dev, staging and prod environments with GitOps, Terraform modules, GitHub Actions and CloudWatch observability.',
       backend:
@@ -99,21 +99,21 @@ export const COPY = {
       production:
         'Both of my flagship products run in production: I was the backend and cloud engineer on Olympus Vision on AWS, and I built CareOmni solo. It runs inside a live agency with 227 clients, 194 caregivers and 470 active shifts.',
       certs:
-        'I hold five certifications: AWS Certified Generative AI Developer – Professional, AWS Certified AI Business Strategist, AWS Certified Solutions Architect – Professional and Associate, and Huawei HCIA-Datacom.',
+        'AWS Certified AI Business Strategist covers deciding what is worth building. AWS Certified Generative AI Developer – Professional covers building it. I also hold AWS Certified Solutions Architect – Professional and Associate, plus Huawei HCIA-Datacom.',
       incidents:
         'When an AWS account move took down my API with a DNS failure, I fixed it and then codified the DNS, certificate and HTTPS listener in Terraform so it cannot happen the same way again.',
       clients:
-        'Clients keep coming back: an agency owner I have supported for several years, and 5-star Upwork reviews for delivering on time and solving complex API integrations.',
+        'A home-care agency owner I\'ve supported for several years praised my "willingness to dig into complex processes and find practical solutions."',
       code: 'The Olympus Vision repo is public, with 32 Terraform files split into modules and tests for the Lambda pipelines.',
     } satisfies Record<ProofId, string>,
   },
 
   mascot: {
-    intro: "Hey! Hiring a Solutions Engineer? Let me show you what I've built.",
+    intro: "Hey! Hiring someone to take AI from idea to production? Let me show you what I've built.",
     focus: 'Two quick questions and I will line up the right proof.',
     proof: 'Nearly there. What would make you pick up the phone?',
     result: 'That is your match. The rest of the page is right below.',
-    contact: 'Want to talk? Email is the fastest way.',
+    contact: "Hiring a Solutions Engineer? Send me the role and I'll tell you straight whether I'm a fit.",
   },
 
   diagram: {

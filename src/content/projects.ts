@@ -8,7 +8,7 @@ export const FEATURED: FeaturedProject[] = [
     name: 'Olympus Vision',
     tagline: 'CCTV cloud storage: ordinary IP cameras, straight to the cloud',
     problem:
-      'Ordinary IP cameras normally need an on-site NVR/DVR. Olympus Vision connects them straight to the cloud.',
+      'Security cameras usually need a recorder box on site. Olympus Vision swaps it for a Raspberry Pi and streams the footage to AWS.',
     built: [
       'A Raspberry Pi or any Linux edge device pulls RTSP and authenticates with a per-camera AWS IoT X.509 certificate, then streams to Kinesis Video Streams',
       'A multi-camera process manager handles several cameras at once',
@@ -57,7 +57,7 @@ export const FEATURED: FeaturedProject[] = [
   {
     id: 'careomni',
     name: 'CareOmni',
-    tagline: 'An operations platform for personal care agencies',
+    tagline: 'The system a live care agency runs on. It cut payroll time by 70%.',
     problem:
       'Agencies run on paper timesheets, spreadsheets and phone calls, and payroll from electronic visit records is error-prone.',
     built: [
