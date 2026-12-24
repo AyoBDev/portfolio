@@ -22,16 +22,16 @@ import { COPY } from '../content/copy';
 >
   {/* The quiz sits above <main> so its result card stays on top of the reordered page. */}
   <Quiz />
-  {/* Static, default-order page: every proof section is in the HTML. The quiz only reorders these sections. */}
+  {/* Static page: every proof section is in the HTML, in the same order as DEFAULT_SECTION_ORDER. The quiz only reorders these sections. */}
   <main id="main" data-sections>
     <Hero />
     {FEATURED.map((project) => <FeaturedProject project={project} />)}
-    <MoreProjects />
     <Experience />
+    <Testimonials />
     <Certifications />
+    <MoreProjects />
     <Skills />
     <Writing />
-    <Testimonials />
     <Contact />
   </main>
 </BaseLayout>

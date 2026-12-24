@@ -1,12 +1,13 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import { DEFAULT_SECTION_ORDER } from '../../src/content/quizConfig';
 
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
   test('all sections render in default order and the quiz is hidden', async ({ page }) => {
     await page.goto('/');
     const ids = await page.locator('main[data-sections] > section').evaluateAll((s) => s.map((e) => e.id));
-    expect(ids).toEqual(['hero', 'olympus-vision', 'careomni', 'projects', 'experience', 'certifications', 'skills', 'writing', 'testimonials', 'contact']);
+    expect(ids).toEqual(DEFAULT_SECTION_ORDER);
     await expect(page.locator('[data-quiz]')).toBeHidden();
     await expect(page.getByText('Private repo · walkthrough on request')).toBeVisible();
     await expect(page.getByText('Internship')).toBeVisible();
@@ -108,7 +109,7 @@ test('contact section shows the real photo and no Bitmoji, with a descriptive al
   // Only the contact section carries the photo; the hero stays Bitmoji-only.
   await expect(page.locator('#hero img.contact-photo-image')).toHaveCount(0);
 });
-test('client testimonials sit just before contact, with honest credits and a link to all reviews', async ({ page }) => {
+test('client testimonials show honest credits and a link to all reviews', async ({ page }) => {
   await page.goto('/?skip=1');
   const cards = page.locator('#testimonials .testimonial');
   await expect(cards).toHaveCount(3);

@@ -21,9 +21,9 @@ export const COPY = {
   },
 
   hero: {
-    headline: 'I work out where AI pays off, then build it on AWS.',
+    headline: 'I work out where AI is worth building, then ship it on AWS. 20+ production chatbots so far.',
     credentialLine:
-      'AWS Certified in generative AI, AI business strategy and solutions architecture · Solution Engineer at an AWS Advanced Tier Partner',
+      'AWS Generative AI Developer – Professional · AWS Solutions Architect – Professional · Solution Engineer at an AWS Advanced Tier Partner',
     certBadgeLabel: 'Certified',
   },
 
@@ -32,7 +32,7 @@ export const COPY = {
     'olympus-vision': 'CAMERAS, MEET THE CLOUD!',
     careomni: 'PAPER TIMESHEETS… RETIRED!',
     projects: 'SIDE QUESTS, FULLY SHIPPED',
-    experience: 'REAL JOBS, REAL UPTIME',
+    experience: 'REAL JOBS, REAL CLIENTS',
     certifications: 'THE PAPER TRAIL… VERIFIED!',
     skills: 'THE TOOLBOX, NO PERCENTAGE BARS',
     writing: 'I ALSO WRITE THINGS!',
@@ -89,7 +89,7 @@ export const COPY = {
       cloud:
         'I run AWS infrastructure as code: Terraform and CloudFormation across 20+ production client deployments, and a full camera-to-cloud platform on ECS Fargate, S3, Kinesis Video Streams and Rekognition.',
       systems:
-        'I have a BSc in Telecommunication Science, I know TCP/IP, OSPF and DNS, and I worked in the University of Ilorin network operations centre as an IT Network Engineer intern.',
+        'As a network operations intern, I configured VLANs, OSPF and firewall rules on a campus network for about 50,000 people.',
       platform:
         'I build the delivery side too: dev, staging and prod environments with GitOps, Terraform modules, GitHub Actions and CloudWatch observability.',
       backend:
@@ -103,17 +103,17 @@ export const COPY = {
       incidents:
         'When an AWS account move took down my API with a DNS failure, I fixed it and then codified the DNS, certificate and HTTPS listener in Terraform so it cannot happen the same way again.',
       clients:
-        'Clients keep coming back: an agency owner I have supported for several years, and 5-star Upwork reviews for delivering on time and solving complex API integrations.',
+        'A home-care agency owner I\'ve supported for several years praised my "willingness to dig into complex processes and find practical solutions."',
       code: 'The Olympus Vision repo is public, with 32 Terraform files split into modules and tests for the Lambda pipelines.',
     } satisfies Record<ProofId, string>,
   },
 
   mascot: {
-    intro: "Hey! Got a business problem AI might solve? Let me show you what I've built.",
+    intro: "Hey! Hiring someone to take AI from idea to production? Let me show you what I've built.",
     focus: 'Two quick questions and I will line up the right proof.',
     proof: 'Nearly there. What would make you pick up the phone?',
     result: 'That is your match. The rest of the page is right below.',
-    contact: 'Want to talk? Email is the fastest way.',
+    contact: "Hiring a Solutions Engineer? Send me the role and I'll tell you straight whether I'm a fit.",
   },
 
   diagram: {

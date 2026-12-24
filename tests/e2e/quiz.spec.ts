@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { DEFAULT_SECTION_ORDER } from '../../src/content/quizConfig';
+import { COPY } from '../../src/content/copy';
 import AxeBuilder from '@axe-core/playwright';
 
 test('full flow tailors the page and keeps every section', async ({ page }) => {
@@ -27,7 +28,7 @@ test('choosing "What clients say" leads with the client testimonials', async ({ 
   await page.getByRole('button', { name: 'Show me why (30 sec)' }).click();
   await page.getByRole('button', { name: 'Cloud infrastructure' }).click();
   await page.getByRole('button', { name: 'What clients say' }).click();
-  await expect(page.locator('[data-pitch]')).toContainText(/clients/i);
+  await expect(page.locator('[data-pitch]')).toContainText(COPY.pitch.proof.clients);
   const ids = await page.locator('main > section').evaluateAll((s) => s.map((e) => e.id));
   expect(ids.slice(0, 2)).toEqual(['hero', 'testimonials']);
   await expect(page).toHaveURL(/\?for=cloud&proof=clients$/);
